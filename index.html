@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Min Portefølje</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+       <nav>
+    
+    <div class="logo">Min Portefølje</div>
+
+    <!-- Skjult avmerkingsboks som styrer om menyen er åpen/lukket-->
+    <input type="checkbox" id="check">
+    
+   
+    <label for="check" class="checkbtn">
+        &#9776; 
+    </label>
+
+    <!-- Menyen-->
+    <ul class="navbar">
+        <li><a href="index.html" class="active">Forside</a></li>
+        <li><a href="ommeg.html">Om meg</a></li>
+        <li><a href="portfolio.html">Portefølje</a></li>
+        <li><a href="kontakt.html">Kontaktinformasjon</a></li>
+    </ul>
+</nav>
+
+<main class="home-container">
+    <section class="intro-banner">
+        <h1>Velkommen til Min Portefølje</h1>
+        <p>Her finner du en oversikt over min kompetanse, interesseområder og prosjekter innen IT og mediedesign.</p>
+    </section>
+
+    <!-- کارت ۱: توسعه وب -->
+    <section class="story-card">
+        <div class="story-image">
+            <img src="Images/webDesign.jpg" alt="Webutvikling">
+        </div>
+        <div class="story-text">
+            <h2>Webutvikling & Design</h2>
+            <p><strong>Interesse:</strong> Jeg brenner for å skape moderne, brukervennlige og responsive nettsider ved hjelp av HTML5, CSS3.</p>
+            <p><strong>Beredskap & Kompetanse:</strong> Klar for prosjekter innen frontend-utvikling, utforming av nettsider for små bedrifter og tilpasning av visuelle konsepter.</p>
+        </div>
+    </section>
+
+    <!-- کارت ۲: شبکه و زیرساخت -->
+    <section class="story-card alt-direction">
+        <div class="story-text">
+            <h2>Nettverk & IT-Infrastruktur</h2>
+            <p><strong>Interesse:</strong> Stor interesse for hvordan datanettverk bygges opp, IP-adressering og sikker kommunikasjon mellom systemer.</p>
+            <p><strong>Beredskap & Kompetanse:</strong> Klar for oppgaver knyttet til grunnleggende nettverkskonfigurasjon, feilsøking i lokale nettverk (LAN) og IT-brukerstøtte.</p>
+        </div>
+        <div class="story-image">
+            <img src="Images/Nettwork.jpg" alt="Nettverk og IT">
+        </div>
+    </section>
+
+    <!-- کارت ۳: مدیادیزاین و پروتوتایپ -->
+    <section class="story-card">
+        <div class="story-image">
+            <img src="Images/Design.jpg" alt="Mediedesign">
+        </div>
+        <div class="story-text">
+            <h2>Mediedesign & Prototyping</h2>
+            <p><strong>Interesse:</strong> Veldig interessert i UX/UI-design, ideutvikling og bygging av interaktive prototyper i Figma.</p>
+            <p><strong>Beredskap & Kompetanse:</strong> Klar for å utvikle wireframes, brukergrensesnitt for mobilapplikasjoner og visuelle idéskisser.</p>
+        </div>
+    </section>
+</main>    
+    <!-- stor vindu for å vise bedre-->
+<div id="imageModal" class="modal" onclick="closeModal()">
+    <span class="close-btn">&times;</span>
+    <img class="modal-content" id="expandedImg">
+</div>    
+<footer>
+        <p>&copy; 2026 Faramarz - Min Portefølje</p>
+</footer>
+   
+</body>
+</html>
