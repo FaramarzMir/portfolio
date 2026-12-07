@@ -52,28 +52,20 @@
             <!-- ستون دوم: فرم ارسال پیام -->
             <div class="contact-form">
                 <h2>Send en melding</h2>
-                <form action="#" method="POST">
-                    <div class="form-group">
-                        <label for="name">Ditt navn *</label>
-                        <input type="text" id="name" name="name" placeholder="Skriv inn navnet ditt..." required>
-                    </div>
+                <form action="https://formspree.io/f/xpprwarz" method="POST">
+                    <label for="navn">Ditt navn *</label>
+                        <input type="text" id="navn" name="navn" placeholder="Skriv inn navnet ditt..." required>
 
-                    <div class="form-group">
-                        <label for="email">Din e-post *</label>
-                        <input type="email" id="email" name="email" placeholder="navn@eksempel.no" required>
-                    </div>
+                    <label for="epost">Din e-post *</label>
+                        <input type="email" id="epost" name="epost" placeholder="navn@eksempel.no" required>
 
-                    <div class="form-group">
-                        <label for="subject">Emne</label>
-                        <input type="text" id="subject" name="subject" placeholder="Hva gjelder henvendelsen?">
-                    </div>
+                    <label for="emne">Emne</label>
+                        <input type="text" id="emne" name="emne" placeholder="Hva gjelder henvendelsen?">
 
-                    <div class="form-group">
-                        <label for="message">Melding *</label>
-                        <textarea id="message" name="message" rows="5" placeholder="Skriv meldingen din her..." required></textarea>
-                    </div>
+                    <label for="melding">Melding *</label>
+                        <textarea id="melding" name="melding" rows="5" placeholder="Skriv meldingen din her..." required></textarea>
 
-                    <button type="submit" class="btn-submit">Send melding</button>
+                        <button type="submit">Send melding</button>
                 </form>
             </div>
         </div>
