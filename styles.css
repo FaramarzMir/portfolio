@@ -417,3 +417,16 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+.story-image {
+  display: flex;
+  flex-direction: column;
+}
+
+.photo-credit {
+  margin: 0;
+  padding: 6px 10px;
+  font-size: 0.78rem;
+  color: #555555;
+  background-color: #f4f6f5;
+  border-top: 1px solid #e2e8e4;
+}
