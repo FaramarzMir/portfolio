@@ -430,3 +430,41 @@ footer {
   background-color: #f4f6f5;
   border-top: 1px solid #e2e8e4;
 }
+/* style for photo in Om meg */
+.about-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  margin-bottom: 20px;
+}
+
+.about-intro {
+  flex: 1;
+}
+
+.profile-box {
+  margin: 0;
+  width: 220px;
+  flex-shrink: 0;
+  text-align: center;
+}
+
+.profile-box img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .about-hero {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .profile-box {
+    width: 100%;
+    max-width: 240px;
+  }
+}
